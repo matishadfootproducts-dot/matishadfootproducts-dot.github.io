@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MATISHAD - Mati Swad</title>
+<style>
+body{margin:0;font-family:Arial;background:#fff8e1}
+header{background:#1a5c2a;color:white;text-align:center;padding:25px 10px}
+header h1{margin:0;font-size:38px}
+header h2{margin:5px;color:#ffcc00}
+.btn{background:#ffcc00;color:black;padding:12px 22px;border-radius:25px;display:inline-block;margin-top:10px;font-weight:bold}
+.banner img{width:100%;border-radius:0}
+.box{background:white;margin:15px;padding:15px;border-radius:14px;box-shadow:0 0 10px #ccc;text-align:center}
+.box img{width:100%;height:200px;object-fit:cover;border-radius:10px}
+.price{color:#1a5c2a;font-weight:bold;font-size:22px}
+button{background:#25D366;color:white;border:none;padding:13px;width:100%;font-size:17px;border-radius:8px;margin-top:10px;font-weight:bold}
+.contact{background:#1a5c2a;color:white;text-align:center;padding:20px;margin:15px;border-radius:14px}
+.contact a{display:block;background:#25D366;color:white;padding:14px;border-radius:8px;text-decoration:none;font-weight:bold;margin-top:10px}
+</style>
+</head>
+<body>
+<header>
+<h1>MATISHAD</h1>
+<h2>মাটি স্বাদ</h2>
+<p>খাঁটি স্বাদ, বিশ্বাসের সাথে</p>
+<div class="btn">আমাদের পণ্য দেখুন</div>
+</header>
+
+<div class="banner">
+<img src="packet.jpg">
+</div>
+
+<div class="box">
+<h3>🍯 MATISHAD খাঁটি মধু - ১ কেজি</h3>
+<p>সুন্দরবনের খাঁটি মধু, কোনো ভেজাল নাই</p>
+<p class="price">৬৫০ টাকা</p>
+<a href="https://wa.me/8801924129710?text=Ami MATISHAD Modhu nite chai"><button>অর্ডার করুন</button></a>
+</div>
+
+<div class="box">
+<h3>🫒 MATISHAD খাঁটি সরিষার তেল - ১ লিটার</h3>
+<p>দেশি সরিষা ভাঙানো খাঁটি তেল</p>
+<p class="price">২৮০ টাকা</p>
+<a href="https://wa.me/8801924129710?text=Ami MATISHAD Sorisar Tel nite chai"><button>অর্ডার করুন</button></a>
+</div>
+
+<div class="box">
+<h3>🟡 MATISHAD খাঁটি হলুদের গুঁড়া - ৫০০ গ্রাম</h3>
+<p>রোদে শুকানো দেশি হলুদের গুঁড়া</p>
+<p class="price">২৮০ টাকা</p>
+<a href="https://wa.me/8801924129710?text=Ami MATISHAD Holuder Gura nite chai"><button>অর্ডার করুন</button></a>
+</div>
+
+<div class="box">
+<h3>🌶️ MATISHAD খাঁটি মরিচের গুঁড়া - ৫০০ গ্রাম</h3>
+<p>ঝাল আর রঙে সেরা দেশি মরিচ</p>
+<p class="price">২৭০ টাকা</p>
+<a href="https://wa.me/8801924129710?text=Ami MATISHAD Moricher Gura nite chai"><button>অর্ডার করুন</button></a>
+</div>
+
+<div class="contact">
+<h3>MATISHAD - 📞 যোগাযোগ করুন</h3>
+<p>WhatsApp / Call: <b>01924129710</b></p>
+<a href="https://wa.me/8801924129710">WhatsApp a Order Koren</a>
+</div>
+</body>
+</html>
